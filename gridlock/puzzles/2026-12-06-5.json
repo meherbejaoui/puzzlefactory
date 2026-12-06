@@ -1,0 +1,144 @@
+{
+  "format": 1,
+  "id": "2026-12-06-5",
+  "size": 5,
+  "seed": "2026-12-06",
+  "pattern": "stairs-4",
+  "generatedAt": "2026-12-06T07:14:47Z",
+  "grid": [
+    "##SIT",
+    "PLANE",
+    "LATTE",
+    "ONION",
+    "TEN##"
+  ],
+  "numbers": [
+    [
+      -1,
+      -1,
+      1,
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      0,
+      0,
+      -1,
+      -1
+    ]
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "length": 3,
+      "answer": "U0lU",
+      "clue": "Take a seat"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 5,
+      "answer": "U0FUSU4=",
+      "clue": "Glossy fabric"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 4,
+      "answer": "SU5UTw==",
+      "clue": "Toward the inside"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 4,
+      "answer": "VEVFTg==",
+      "clue": "Adolescent"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 5,
+      "answer": "UExBTkU=",
+      "clue": "Jet"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "length": 4,
+      "answer": "UExPVA==",
+      "clue": "Story line"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "length": 4,
+      "answer": "TEFORQ==",
+      "clue": "Bowling path"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 5,
+      "answer": "TEFUVEU=",
+      "clue": "Coffee with milk"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 5,
+      "answer": "T05JT04=",
+      "clue": "Layered bulb"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "length": 3,
+      "answer": "VEVO",
+      "clue": "Digits on two hands"
+    }
+  ]
+}
