@@ -1,0 +1,144 @@
+{
+  "format": 1,
+  "id": "2026-12-09-5",
+  "size": 5,
+  "seed": "2026-12-09",
+  "pattern": "corners-4",
+  "generatedAt": "2026-12-09T11:02:07Z",
+  "grid": [
+    "#AID#",
+    "OWNER",
+    "DANCE",
+    "DREAD",
+    "#DRY#"
+  ],
+  "numbers": [
+    [
+      -1,
+      1,
+      2,
+      3,
+      -1
+    ],
+    [
+      4,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      8,
+      0,
+      0,
+      -1
+    ]
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "length": 3,
+      "answer": "QUlE",
+      "clue": "Help"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 5,
+      "answer": "QVdBUkQ=",
+      "clue": "Trophy"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 5,
+      "answer": "SU5ORVI=",
+      "clue": "On the inside"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 5,
+      "answer": "REVDQVk=",
+      "clue": "Rot away"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 5,
+      "answer": "T1dORVI=",
+      "clue": "One who holds the deed"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "length": 3,
+      "answer": "T0RE",
+      "clue": "Not even"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "length": 3,
+      "answer": "UkVE",
+      "clue": "Fire truck color"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 5,
+      "answer": "REFOQ0U=",
+      "clue": "Move to music"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 5,
+      "answer": "RFJFQUQ=",
+      "clue": "Fear greatly"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "length": 3,
+      "answer": "RFJZ",
+      "clue": "Not wet"
+    }
+  ]
+}
