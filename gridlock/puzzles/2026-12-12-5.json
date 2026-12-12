@@ -1,0 +1,144 @@
+{
+  "format": 1,
+  "id": "2026-12-12-5",
+  "size": 5,
+  "seed": "2026-12-12",
+  "pattern": "pinwheel-4",
+  "generatedAt": "2026-12-12T14:39:38Z",
+  "grid": [
+    "STOP#",
+    "ARCH#",
+    "DECOR",
+    "#AUTO",
+    "#TROT"
+  ],
+  "numbers": [
+    [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      7
+    ],
+    [
+      -1,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      9,
+      0,
+      0,
+      0
+    ]
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 4,
+      "answer": "U1RPUA==",
+      "clue": "Halt"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "length": 3,
+      "answer": "U0FE",
+      "clue": "Blue in mood"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 5,
+      "answer": "VFJFQVQ=",
+      "clue": "Something special"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 5,
+      "answer": "T0NDVVI=",
+      "clue": "Take place"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 5,
+      "answer": "UEhPVE8=",
+      "clue": "Snapshot"
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 4,
+      "answer": "QVJDSA==",
+      "clue": "Curved doorway"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 5,
+      "answer": "REVDT1I=",
+      "clue": "Room styling"
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "length": 3,
+      "answer": "Uk9U",
+      "clue": "Decay"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "length": 4,
+      "answer": "QVVUTw==",
+      "clue": "Car, formally"
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "length": 4,
+      "answer": "VFJPVA==",
+      "clue": "Horse's gait"
+    }
+  ]
+}
