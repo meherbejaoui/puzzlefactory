@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "id": "2026-12-29-10x10",
+  "kind": "daily",
+  "title": null,
+  "rows": 10,
+  "cols": 10,
+  "rowClues": [
+    [],
+    [
+      2,
+      3
+    ],
+    [
+      3
+    ],
+    [
+      3
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      8
+    ],
+    [
+      8
+    ],
+    [
+      8
+    ],
+    []
+  ],
+  "colClues": [
+    [],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      5
+    ],
+    [
+      5
+    ],
+    [
+      5
+    ],
+    [
+      5
+    ],
+    [
+      8
+    ],
+    [
+      8
+    ],
+    [
+      5
+    ]
+  ],
+  "solution": "AABhwAHAAcA/wH/Af4B/gH+AAAA=",
+  "difficulty": {
+    "passes": 24,
+    "grade": "medium"
+  },
+  "seed": "2026-12-29",
+  "generatedAt": "2026-12-29T06:55:48Z",
+  "slug": null
+}

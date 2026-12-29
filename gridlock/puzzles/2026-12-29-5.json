@@ -1,0 +1,144 @@
+{
+  "format": 1,
+  "id": "2026-12-29-5",
+  "size": 5,
+  "seed": "2026-12-29",
+  "pattern": "stairs-4",
+  "generatedAt": "2026-12-29T06:55:48Z",
+  "grid": [
+    "##SUM",
+    "CEASE",
+    "LATER",
+    "ASIDE",
+    "PEN##"
+  ],
+  "numbers": [
+    [
+      -1,
+      -1,
+      1,
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      0,
+      0,
+      -1,
+      -1
+    ]
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "length": 3,
+      "answer": "U1VN",
+      "clue": "Total"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 5,
+      "answer": "U0FUSU4=",
+      "clue": "Glossy fabric"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 4,
+      "answer": "VVNFRA==",
+      "clue": "Second hand"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 4,
+      "answer": "TUVSRQ==",
+      "clue": "Nothing more than"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 5,
+      "answer": "Q0VBU0U=",
+      "clue": "Stop"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "length": 4,
+      "answer": "Q0xBUA==",
+      "clue": "Applaud"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "length": 4,
+      "answer": "RUFTRQ==",
+      "clue": "Comfort"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 5,
+      "answer": "TEFURVI=",
+      "clue": "Afterward"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 5,
+      "answer": "QVNJREU=",
+      "clue": "Off to one side"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "length": 3,
+      "answer": "UEVO",
+      "clue": "Writing tool"
+    }
+  ]
+}
