@@ -1,0 +1,144 @@
+{
+  "format": 1,
+  "id": "2026-12-31-5",
+  "size": 5,
+  "seed": "2026-12-31",
+  "pattern": "corners-4",
+  "generatedAt": "2026-12-31T06:00:31Z",
+  "grid": [
+    "#CAP#",
+    "RAPID",
+    "AMPLE",
+    "MELON",
+    "#LET#"
+  ],
+  "numbers": [
+    [
+      -1,
+      1,
+      2,
+      3,
+      -1
+    ],
+    [
+      4,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      8,
+      0,
+      0,
+      -1
+    ]
+  ],
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "length": 3,
+      "answer": "Q0FQ",
+      "clue": "Baseball hat"
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "length": 5,
+      "answer": "Q0FNRUw=",
+      "clue": "Desert humper"
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "length": 5,
+      "answer": "QVBQTEU=",
+      "clue": "Orchard fruit"
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 5,
+      "answer": "UElMT1Q=",
+      "clue": "Cockpit boss"
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "length": 5,
+      "answer": "UkFQSUQ=",
+      "clue": "Very fast"
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "length": 3,
+      "answer": "UkFN",
+      "clue": "Butt heads"
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "length": 3,
+      "answer": "REVO",
+      "clue": "Lion's home"
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "length": 5,
+      "answer": "QU1QTEU=",
+      "clue": "More than enough"
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "length": 5,
+      "answer": "TUVMT04=",
+      "clue": "Cantaloupe or honeydew"
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "length": 3,
+      "answer": "TEVU",
+      "clue": "Allow"
+    }
+  ]
+}
